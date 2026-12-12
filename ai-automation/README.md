@@ -1,5 +1,7 @@
 # AI Automation
 
+[Browse AI Automation evidence](evidence/README.md)
+
 [Portfolio overview](../README.md)
 
 This section is ready for workflow diagrams, sanitized exports, and test or deployment records.

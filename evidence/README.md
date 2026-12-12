@@ -2,6 +2,16 @@
 
 [Portfolio overview](../README.md)
 
+## Evidence by category
+
+- [Digital Marketing Strategy](../digital-marketing/evidence/README.md)
+- [SEO & Search Visibility](../seo-portfolio/evidence/README.md)
+- [Web Development & UI/UX](../web-development/evidence/README.md)
+- [AI Automation](../ai-automation/evidence/README.md)
+- [CRM & Lead Operations](../crm-lead-operations/evidence/README.md)
+- [Content Creation](../content-creation/evidence/README.md)
+- [Social Media Marketing](../social-media-marketing/evidence/README.md)
+
 ## Evidence index
 
 | Area | Evidence or material to add |

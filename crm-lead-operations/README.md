@@ -1,5 +1,7 @@
 # CRM & Lead Operations
 
+[Browse CRM & Lead Operations evidence](evidence/README.md)
+
 [Portfolio overview](../README.md)
 
 This section is ready for the case study that follows a property enquiry from intake to handover.

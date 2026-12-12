@@ -1,5 +1,7 @@
 # Zenith Group SEO Portfolio
 
+[Browse SEO & Search Visibility evidence](evidence/README.md)
+
 **Shah Hussain Bangash · Technical SEO and search performance for Dubai real estate websites**
 
 My SEO work at Zenith Group covers keyword and content planning, site structure, crawl checks, and Search Console reporting. The examples below connect public website work to dated search-performance evidence and a multi-site audit tracker.
