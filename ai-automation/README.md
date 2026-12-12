@@ -4,6 +4,32 @@ I delivered AI automation projects for Zenith Group. My public n8n portfolio con
 
 [Workflow evidence](evidence/README.md) · [Zenith Group Experiences](../README.md)
 
+## Featured workflow diagrams
+
+### Zenith Slack AI Bot
+
+Staff can ask the assistant from Slack. n8n routes the message to Gemini and returns the reply to the originating channel.
+
+![Zenith Slack AI Bot workflow from Slack mention to Gemini response and back to Slack](images/zenith-slack-ai-bot.png)
+
+[Workflow configuration](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/README.md) · [Validation record](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/validation.json)
+
+### Real Estate Lead Approval
+
+The workflow checks for duplicate enquiries in Odoo and routes drafted outreach to a reviewer before sending.
+
+![Real estate lead workflow showing validation, duplicate checks, sales approval, and separate approved and held paths](images/real-estate-lead-approval.png)
+
+[Workflow configuration](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/01-ai-real-estate-lead-management/README.md) · [Local fixture results](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/01-ai-real-estate-lead-management/approval-execution.json)
+
+### Website Uptime Monitoring
+
+The local rehearsal exercised HTTP 200, HTTP 503, and missing-domain cases. The 503 fixture recorded one alert.
+
+![Website uptime workflow showing up, down, and missing-domain paths](images/website-uptime-monitoring.png)
+
+[Workflow configuration](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/16-uptime-monitor/README.md) · [Local fixture results](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/16-uptime-monitor/first-execution.json)
+
 ## What these projects address
 
 | Business area | Problem addressed |
