@@ -1,17 +1,13 @@
 # Digital Marketing Strategy
 
-[Browse Digital Marketing Strategy evidence](evidence/README.md)
+[Zenith Group Experiences](../README.md) · [Evidence](evidence/README.md)
 
-[Portfolio overview](../README.md)
+My documented portfolio work covers website journeys for distinct property audiences. The examples below show audience targeting and enquiry design that can be evaluated independently of campaign performance.
 
-This section is ready for campaign and conversion case studies.
+| Example | Focus | Evidence |
+| --- | --- | --- |
+| **Joint venture website** | Separate entry points for plot owners and investors, followed by guidance, offers, and proposal actions. | [Visitor journeys](../case-studies/01-joint-venture/README.md) |
+| **Dubai Property Development** | Distinct routes for local agencies, international agencies, and investors. | [Audience and enquiry design](../case-studies/02-property-development/README.md#property-enquiry-interface) |
+| **Property search visibility** | Dated organic search performance for selected sites. | [Search Console results](../google-search-visibility/README.md) |
 
-| Area | Material to include |
-| --- | --- |
-| Audience research | Target audiences, search intent, and customer needs. |
-| Campaign planning | Campaign objectives, channels, and delivery scope. |
-| Lead-generation funnels | Acquisition paths and enquiry conversion points. |
-| Paid advertising | Approved examples and dated results. |
-| Conversion optimization | Test design, baseline, observed result, and limitations. |
-
-[Website case studies](../README.md#featured-case-studies) · [Analytics & Evidence](../evidence/README.md)
+Paid media spend, attributed leads, and conversion lift belong here once supported by approved campaign records.

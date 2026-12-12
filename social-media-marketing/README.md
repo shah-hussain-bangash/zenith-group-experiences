@@ -1,16 +1,11 @@
 # Social Media Marketing
 
-[Browse Social Media Marketing evidence](evidence/README.md)
+[Zenith Group Experiences](../README.md) · [Evidence](evidence/README.md)
 
-[Portfolio overview](../README.md)
+This section is prepared for Zenith social media campaign case studies. Channel-specific campaign posts and performance reports are pending.
 
-This section is ready for campaign examples and platform performance evidence.
-
-| Area | Material to include |
+| Evidence to add | What it should show |
 | --- | --- |
-| Channel strategy | Audience, objectives, and channel choices. |
-| Content calendars | A representative publishing schedule and editorial themes. |
-| Campaign examples | Selected posts, creative assets, and campaign responsibilities. |
-| Performance reports | Dated reach, engagement, and attributed outcomes where measured. |
-
-[Content Creation](../content-creation/README.md) · [Analytics & Evidence](../evidence/README.md)
+| **Channel strategy** | Target audience, campaign objective, platform, and my responsibilities. |
+| **Content calendar and samples** | A dated schedule and representative public posts with contribution notes. |
+| **Campaign results** | Platform, dates, reach or engagement, and the source report. For conversions, include the attribution method. |

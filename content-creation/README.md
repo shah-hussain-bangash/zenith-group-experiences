@@ -1,14 +1,13 @@
 # Content Creation
 
-[Browse Content Creation evidence](evidence/README.md)
+[Zenith Group Experiences](../README.md) · [Evidence](evidence/README.md)
 
-[Portfolio overview](../README.md)
+My published website samples include property guides, investment pages, and audience-specific navigation copy. The case studies show what the pages were built to help readers do, and the WordPress records identify selected page contributions.
 
-This section is ready for selected publishable samples and a short note on my contribution to each one.
+| Sample | Purpose | Evidence |
+| --- | --- | --- |
+| **Plot Owner Solutions** | Explain joint venture and self-development options before visitors decide whether to enquire. | [Guide and screenshots](../case-studies/01-joint-venture/README.md#website-screenshots) |
+| **Dubai Investment Ready Properties** | Present an investment landing page with an Elementor layout and a clear heading. | [WordPress and Elementor records](../evidence/README.md#zenith-developer-wordpress-contribution) |
+| **Property investment and pooled investment guides** | Help readers understand the subject and find relevant offers. | [Investment guide case study](../case-studies/04-dubai-property-investment/README.md) · [Pooled investment case study](../case-studies/05-pooled-investment/README.md) |
 
-| Area | Material to include |
-| --- | --- |
-| SEO articles | Published articles and the search intent they address. |
-| Property copy | Landing pages, listing copy, and property campaign messaging. |
-| Brochures and graphics | Selected creative work with audience and objective. |
-| Property videos | Public video links and production responsibilities. |
+Published page attribution establishes a scoped contribution. Brochures, graphics, and videos can be added with their individual credits and public links.

@@ -21,6 +21,8 @@
 | Paid campaign reports | Add approved exports with the campaign scope and dates. |
 | CRM and automation | Add sanitized workflow test records, baselines, and observed outcomes. |
 
+For lead routing, approvals, uptime, and data collectors, see the [AI Automation execution reports](../ai-automation/evidence/README.md). For enquiry ownership and consent, see the [CRM walkthrough](../crm-lead-operations/evidence/README.md). These portfolio rehearsals use fictional records or simulated providers.
+
 ## Measurement notes
 
 For each result, record the source, measurement period, baseline or denominator, and limitations. Confirm permission before publishing workplace evidence and remove personal data from exports and captures.

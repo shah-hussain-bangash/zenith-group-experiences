@@ -1,9 +1,6 @@
 # CRM & Lead Operations Evidence
 
-[CRM & Lead Operations experience](../README.md) · [Zenith Group Experiences](../../README.md)
+[Experience summary](../README.md) · [Zenith Group Experiences](../../README.md)
 
-Use this folder for sanitized CRM maps, pipeline stages, assignment rules, and lead handover or delivery records.
-
-## Adding evidence
-
-Keep each entry in this folder with a short note describing the project, my contribution, the source or reporting period, and what the record demonstrates. For measured results, include the sample size or denominator and any relevant limits. Use approved material with personal and confidential details removed.
+- [Local website-to-operations walkthrough](https://github.com/shah-hussain-bangash/dubai-property-developers/blob/main/docs/verification/website-operations-local-2026-11-24.md) — one synthetic enquiry, consent and source tracking, assigned owner, and linked client brief.
+- [n8n duplicate and approval scenarios](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/workflows/01-ai-real-estate-lead-management/approval-execution.json) — synthetic CRM record creation, updates, and review outcomes.

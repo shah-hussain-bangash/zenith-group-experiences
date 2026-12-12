@@ -1,9 +1,7 @@
 # Digital Marketing Strategy Evidence
 
-[Digital Marketing Strategy experience](../README.md) · [Zenith Group Experiences](../../README.md)
+[Experience summary](../README.md) · [Zenith Group Experiences](../../README.md)
 
-Use this folder for campaign briefs, audience research, funnel reports, ad experiments, and conversion results.
-
-## Adding evidence
-
-Keep each entry in this folder with a short note describing the project, my contribution, the source or reporting period, and what the record demonstrates. For measured results, include the sample size or denominator and any relevant limits. Use approved material with personal and confidential details removed.
+- [Joint venture audience and page journeys](../../case-studies/01-joint-venture/README.md) — website positioning and calls to action.
+- [Dubai Property Development enquiry interface](../../case-studies/02-property-development/README.md#property-enquiry-interface) — the visible enquiry path.
+- [Google Search visibility](../../google-search-visibility/README.md) — dated organic search evidence, reported at property level.
