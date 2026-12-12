@@ -10,7 +10,7 @@ Choose a category to open its experience summary and evidence. Each category has
 
 | Section | Scope | Evidence status | Browse evidence |
 | --- | --- | --- | --- |
-| [Overview & Featured Case Studies](#featured-case-studies) | My role, the website program, and selected projects. | Existing website case studies. | [Case studies](#featured-case-studies) |
+| [Overview & Featured Case Studies](overview/README.md) | My role, the website program, and selected projects. | Existing website case studies. | [Case studies](#featured-case-studies) |
 | [Digital Marketing Strategy](digital-marketing/README.md) | Audience research, campaign planning, lead funnels, paid media, and conversion optimization. | Campaign case studies pending. | [Digital Marketing Strategy evidence](digital-marketing/evidence/README.md) |
 | [SEO & Search Visibility](seo-portfolio/README.md) | Technical, on-page, content, local, and off-page SEO, structured data, and multi-site reporting. | Existing audits and Search Console evidence. | [SEO & Search Visibility evidence](seo-portfolio/evidence/README.md) |
 | [Web Development & UI/UX](web-development/README.md) | Website directory, case studies, landing pages, enquiry forms, and mobile experience. | Existing website case studies and screenshots. | [Web Development & UI/UX evidence](web-development/evidence/README.md) |
