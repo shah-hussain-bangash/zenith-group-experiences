@@ -1,9 +1,6 @@
 # Content Creation Evidence
 
-[Content Creation experience](../README.md) · [Zenith Group Experiences](../../README.md)
+[Experience summary](../README.md) · [Zenith Group Experiences](../../README.md)
 
-Use this folder for published articles, property copy, brochures, graphics, and original video samples with contribution notes.
-
-## Adding evidence
-
-Keep each entry in this folder with a short note describing the project, my contribution, the source or reporting period, and what the record demonstrates. For measured results, include the sample size or denominator and any relevant limits. Use approved material with personal and confidential details removed.
+- [Plot owner website copy and navigation](../../case-studies/01-joint-venture/README.md#website-screenshots) — published guide context and screenshots.
+- [Zenith Developer contribution records](../../evidence/README.md#zenith-developer-wordpress-contribution) — attributed WordPress pages and an Elementor excerpt.

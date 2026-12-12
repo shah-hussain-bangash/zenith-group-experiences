@@ -4,6 +4,12 @@
 
 This section introduces my work on Zenith Group's Dubai real estate websites, search visibility, and enquiry journeys.
 
+## Where to start
+
+- [Web Development & UI/UX](../web-development/README.md) for live-site case studies, public route checks, and WordPress and Elementor evidence.
+- [AI Automation](../ai-automation/README.md) for reproducible n8n rehearsals and their execution reports.
+- [SEO & Search Visibility](../seo-portfolio/README.md) for dated Search Console results and audit scope.
+
 ## Featured case studies
 
 | Project | What to review |

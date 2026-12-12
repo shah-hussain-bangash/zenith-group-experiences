@@ -8,6 +8,10 @@ My SEO work at Zenith Group covers keyword and content planning, site structure,
 
 [Search Console results](#google-search-console-results) · [Technical SEO audits](#technical-seo-audits) · [Website ranking catalog](../google-search-visibility/website-ranking-catalog.md) · [Back to the portfolio overview](../README.md)
 
+## Featured result
+
+Dubai Property Development recorded **4,097 clicks** and **874,403 impressions** in Google Web Search from **22 July 2025 to 21 November 2026**. Zenith Developer recorded **1,061 clicks** and **84,366 impressions** from **22 August to 21 November 2026**. These are property-level totals for different reporting periods. [Source notes and exports](../google-search-visibility/README.md)
+
 ## SEO categories
 
 | Area | Evidence or material to add |
