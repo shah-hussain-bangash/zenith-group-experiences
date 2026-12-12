@@ -1,10 +1,22 @@
-# Zenith Group Web Development Portfolio
+# Zenith Group — Digital Growth & Technology Portfolio
 
-**Dubai real estate websites · Multi-site delivery · Customer and partner journeys**
+**Dubai real estate · Websites, search visibility, and lead operations**
 
 I developed websites for Zenith Group across property development, investment, and broker collaboration. The case studies and ChatGPT Sites gallery show how I turn business requirements into public websites with clear navigation and enquiry paths.
 
-[Featured case studies](#featured-case-studies) · [ChatGPT Sites gallery](chatgpt-sites-portfolio/README.md) · [SEO Portfolio](seo-portfolio/README.md) · [Google Search visibility](google-search-visibility/README.md) · [Program scope](website-index/README.md) · [Evidence and verification](evidence/README.md)
+## Portfolio navigation
+
+| Section | Scope | Evidence status |
+| --- | --- | --- |
+| [Overview & Featured Case Studies](#featured-case-studies) | My role, the website program, and selected projects. | Existing website case studies. |
+| [Digital Marketing Strategy](digital-marketing/README.md) | Audience research, campaign planning, lead funnels, paid media, and conversion optimization. | Campaign case studies pending. |
+| [SEO & Search Visibility](seo-portfolio/README.md) | Technical, on-page, content, local, and off-page SEO, structured data, and multi-site reporting. | Existing audits and Search Console evidence. |
+| [Web Development & UI/UX](web-development/README.md) | Website directory, case studies, landing pages, enquiry forms, and mobile experience. | Existing website case studies and screenshots. |
+| [AI Automation](ai-automation/README.md) | Workflow inventory, lead qualification, enquiry routing, follow-up, monitoring, and reporting. | Workflow evidence pending. |
+| [CRM & Lead Operations](crm-lead-operations/README.md) | Lead capture, duplicate handling, assignment, pipeline stages, and handover. | CRM case studies pending. |
+| [Content Creation](content-creation/README.md) | SEO articles, property copy, brochures, graphics, and property video. | Selected samples pending. |
+| [Social Media Marketing](social-media-marketing/README.md) | Channel strategy, content calendars, campaign examples, and performance reporting. | Campaign samples and reports pending. |
+| [Analytics & Evidence](evidence/README.md) | Website verification, search and conversion reports, and measurement notes. | Existing website and Search Console records. |
 
 ## Program at a glance
 

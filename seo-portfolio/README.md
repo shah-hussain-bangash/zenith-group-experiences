@@ -4,7 +4,20 @@
 
 My SEO work at Zenith Group covers keyword and content planning, site structure, crawl checks, and Search Console reporting. The examples below connect public website work to dated search-performance evidence and a multi-site audit tracker.
 
-[Search Console results](#google-search-console-results) · [Technical SEO audits](#technical-seo-audits) · [Website ranking catalog](../google-search-visibility/website-ranking-catalog.md) · [Back to the web development portfolio](../README.md)
+[Search Console results](#google-search-console-results) · [Technical SEO audits](#technical-seo-audits) · [Website ranking catalog](../google-search-visibility/website-ranking-catalog.md) · [Back to the portfolio overview](../README.md)
+
+## SEO categories
+
+| Area | Evidence or material to add |
+| --- | --- |
+| Technical SEO | [Technical audits](#technical-seo-audits) cover crawl, sitemaps, URL structure, and website quality. |
+| On-page SEO | [Audit scope](#what-the-audit-covered) covers page structure, FAQs, and links. |
+| Content SEO | [Audit scope](#what-the-audit-covered) covers keyword and content reviews. Add individual content case studies as they become available. |
+| Local SEO | Add location-page case studies and any verified local listing work. |
+| Off-page SEO | Add verified placement, backlink, or referral records. |
+| Structured data | Add markup examples and validation results. |
+| Multi-website SEO | [Website ranking tracker](#website-ranking-tracker) and [site directory](../website-index/README.md). |
+| Search visibility reports | [Dated Google Search Console results](#google-search-console-results). |
 
 ## Google Search Console results
 
@@ -55,4 +68,4 @@ The desktop SEO tracker lists **68 unique domains**. It contains **179 recorded 
 
 The [ranking catalog](../google-search-visibility/website-ranking-catalog.md) covers **91 entries across 77 unique domains**, with a recorded position for **70 domains**. It preserves historical positions from the ranking tracker. Use the dated Search Console tables above for the two measured query results.
 
-[Evidence and verification](../evidence/README.md) · [Back to the web development portfolio](../README.md)
+[Evidence and verification](../evidence/README.md) · [Back to the portfolio overview](../README.md)
