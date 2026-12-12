@@ -1,11 +1,16 @@
 # AI Automation Evidence
 
-[Experience summary](../README.md) · [Zenith Group Experiences](../../README.md)
+[AI Automation at Zenith Group](../README.md) · [Zenith Group Experiences](../../README.md)
 
-| Evidence | Environment | What to inspect |
-| --- | --- | --- |
-| [Lead approval execution](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/workflows/01-ai-real-estate-lead-management/approval-execution.json) | Local n8n 2.50.6 with mock CRM, model, approval, and delivery services | New-approved, replay-denied, replay-string-approval, and missing-email cases. |
-| [Uptime execution](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/workflows/16-uptime-monitor/first-execution.json) | Local n8n with loopback fixtures | Up, Down, and Unknown classifications and the recorded alert. |
-| [Collector execution](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/collector-execution-2026-12-04.json) | Local n8n with synthetic provider data | Scenario-level outputs and whether each case reached the reporting sink. |
+## Uploaded workflow records
 
-Future workplace evidence belongs here once approved for publication. Include the workflow revision, run date, input scope, and which systems were live or simulated.
+- **Zenith Slack AI Bot:** [Public workflow](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/workflow.json) and [static validation](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/validation.json) show the Slack trigger, Gemini integration, and response routing. The public export is inactive by default.
+- **EspoCRM lead and reply workflows:** [Lead intake and review](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/20-espocrm-lead-management/README.md) and [email reply routing](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/21-espocrm-email-reply-management/README.md) document integration steps and configuration requirements.
+
+## Execution records
+
+- **Lead approval:** [Four n8n scenarios](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/01-ai-real-estate-lead-management/approval-execution.json) cover approved, denied, malformed approval, and missing-email behavior with mock CRM, model, approval, and delivery services. This report uses the Odoo variant.
+- **Uptime monitoring:** [Three fixture scenarios](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/16-uptime-monitor/first-execution.json) cover healthy, unavailable, and missing-domain inputs.
+- **Analytics collectors:** [Ten fixture runs](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/collector-execution-2026-12-04.json) cover four collectors using synthetic provider responses and a simulated reporting sink.
+
+These records establish the scope of the public exports and the observed behavior of the test runs. Workplace rollout dates, live provider receipts, and business outcomes have no public evidence linked here.
