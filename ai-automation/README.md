@@ -18,7 +18,16 @@ Staff can ask the assistant from Slack. n8n routes the message to Gemini and ret
 
 The workflow checks for duplicate enquiries in Odoo and routes drafted outreach to a reviewer before sending.
 
+[![Original n8n canvas with lead intake, duplicate handling, AI drafting, and approval nodes](images/n8n-lead-intake-and-approval.jpeg)](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/images/workflow-screenshots/lead-intake-and-approval.jpeg)
+
+*Original n8n gallery screenshot. This historical canvas shows the Google Sheets variant. The linked configuration and local test report below cover the Odoo variant.*
+
+<details>
+<summary>See the simplified Odoo flow</summary>
+
 ![Real estate lead workflow showing validation, duplicate checks, sales approval, and separate approved and held paths](images/real-estate-lead-approval.png)
+
+</details>
 
 [Workflow configuration](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/01-ai-real-estate-lead-management/README.md) · [Local fixture results](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/01-ai-real-estate-lead-management/approval-execution.json)
 
@@ -29,6 +38,14 @@ The local rehearsal exercised HTTP 200, HTTP 503, and missing-domain cases. The 
 ![Website uptime workflow showing up, down, and missing-domain paths](images/website-uptime-monitoring.png)
 
 [Workflow configuration](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/16-uptime-monitor/README.md) · [Local fixture results](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/16-uptime-monitor/first-execution.json)
+
+### Social Publishing Review
+
+[![Original n8n gallery design showing scheduled social content drafting and Telegram approval](images/n8n-social-publishing-flow.png)](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/images/social-designs/social-publishing-text-flow.png)
+
+*Design reference from the n8n gallery. It illustrates drafting, review, and publishing decisions.*
+
+[Social Media Post Automation workflow](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/22-social-media-post-automation/README.md)
 
 ## What these projects address
 
