@@ -4,7 +4,39 @@ I delivered AI automation projects for Zenith Group. My public n8n portfolio con
 
 [Workflow evidence](evidence/README.md) · [Zenith Group Experiences](../README.md)
 
-## Featured workflow diagrams
+## Advanced workflows to review first
+
+### Multi-site traffic monitoring and orchestration
+
+This pair addresses reporting across multiple websites. The master workflow reads an active-site list and calls five collectors for **GA4, Search Console, uptime, PageSpeed, and keyword rankings**. The multi-site traffic export discovers properties across accounts, prepares daily, weekly, and monthly views, writes to Sheets, and prepares Slack reporting.
+
+**Original n8n gallery design.** It shows the planned reporting architecture, including Power BI. The illustrated site count and dashboard values are design examples. The uploaded workflow and collector reports define the tested scope.
+
+[![Original n8n architecture for multi-site traffic monitoring with collector workflows, Sheets, reporting, and alerts](https://raw.githubusercontent.com/shah-hussain-bangash/n8n-ai-automation-portfolio/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/images/traffic-designs/sheets-based-traffic-architecture.png)](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/images/traffic-designs/sheets-based-traffic-architecture.png)
+
+[Master Traffic Orchestrator](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/19-master-traffic-orchestrator/README.md) · [Orchestrator JSON](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/19-master-traffic-orchestrator/workflow.json) · [Multi-site Traffic Monitoring](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/24-multi-site-traffic-monitoring/README.md) · [Monitoring JSON](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/24-multi-site-traffic-monitoring/workflow.json) · [Collector execution report](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/collector-execution-2026-12-04.json)
+
+### AI lead qualification and CRM follow-up
+
+The Odoo workflow validates intake, checks for duplicate records, prepares AI-assisted classification and outreach, and routes drafts to sales for approval. The EspoCRM email workflow handles a related problem by mapping inbound replies to lead activity, tasks, or meeting review.
+
+**Original n8n gallery design.** It shows the proposed Odoo architecture. Some lead-source adapters and the Power BI connection require separate configuration. A native rehearsal against disposable Odoo verified lead creation and replay against the same record.
+
+[![Original n8n and Odoo lead architecture with validation, duplicate checks, AI drafting, and human approval](https://raw.githubusercontent.com/shah-hussain-bangash/n8n-ai-automation-portfolio/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/images/lead-designs/odoo-crm-automation.png)](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/images/lead-designs/odoo-crm-automation.png)
+
+[Odoo lead workflow](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/01-ai-real-estate-lead-management/README.md) · [Odoo workflow JSON](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/01-ai-real-estate-lead-management/workflow.json) · [EspoCRM reply workflow](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/21-espocrm-email-reply-management/README.md) · [EspoCRM reply JSON](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/21-espocrm-email-reply-management/workflow.json) · [Native Odoo rehearsal](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/pull/1)
+
+### Human-reviewed social publishing
+
+The workflow selects content from Sheets, drafts with Anthropic, routes the draft through Telegram review, and includes Google Drive media retrieval and a LinkedIn publishing path. The Facebook and Instagram branches are drafts.
+
+**Original n8n gallery design.** The graphic illustrates the intended approval and revision loop. The export describes the configured steps and their review requirements.
+
+[![Original n8n social publishing design with draft generation, Telegram review, and approved publishing](https://raw.githubusercontent.com/shah-hussain-bangash/n8n-ai-automation-portfolio/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/images/social-designs/approval-based-social-publishing.png)](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/docs/images/social-designs/approval-based-social-publishing.png)
+
+[Social Media Post Automation](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/22-social-media-post-automation/README.md) · [Social publishing JSON](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/22-social-media-post-automation/workflow.json)
+
+## Additional workflow visuals
 
 ### Zenith Slack AI Bot
 
