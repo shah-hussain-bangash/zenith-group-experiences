@@ -2,6 +2,10 @@
 
 [AI Automation at Zenith Group](../README.md) · [Zenith Group Experiences](../../README.md)
 
+## Workflow catalog
+
+The [business problem catalog](../README.md#what-these-projects-address) links directly to each of the 24 project READMEs at the reviewed n8n repository revision. Each workflow directory has a source description and a sanitized export.
+
 ## Uploaded workflow records
 
 - **Zenith Slack AI Bot:** [Public workflow](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/workflow.json) and [static validation](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/validation.json) show the Slack trigger, Gemini integration, and response routing. The public export is inactive by default.

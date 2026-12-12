@@ -1,31 +1,59 @@
 # AI Automation at Zenith Group
 
-I delivered AI automation projects to Zenith Group for real estate operations. This portfolio includes the Zenith Slack AI Bot export, related CRM workflows, and reproducible n8n execution reports.
+I delivered AI automation projects for Zenith Group. My public n8n portfolio contains **24 uploaded workflow exports** covering real estate lead handling, customer communication, website production, content publishing, and site monitoring.
 
-[Project evidence](evidence/README.md) · [Zenith Group Experiences](../README.md)
+[Workflow evidence](evidence/README.md) · [Zenith Group Experiences](../README.md)
 
-## Featured project · Zenith Slack AI Bot
+## What these projects address
 
-A Slack mention triggers an n8n workflow, sends the prompt to Gemini, and routes the response back to the originating Slack channel. The uploaded workflow comes from my Zenith AI Bot export. The public copy is sanitized and inactive by default, and its static validation covers **8 nodes and 8 connections**.
+| Business area | Problem addressed |
+| --- | --- |
+| Sales and CRM | Duplicate enquiries, inconsistent qualification, and missed follow-ups |
+| Customer and staff communication | Repetitive messages and replies spread across inboxes and chat |
+| Website production | Repeated setup work for WordPress pages and Elementor layouts |
+| Content and social publishing | Manual handoffs between drafting, review, media, and publishing |
+| Website monitoring and analytics | Repeated reporting across sites and delayed visibility into downtime |
 
-```mermaid
-flowchart LR
-    A["Slack mention"] --> B["n8n routes the event"]
-    B --> C["Gemini drafts a reply"]
-    C --> D["Reply returns to Slack"]
-```
+The catalog below maps each uploaded project to the business problem it addresses. The exports document workflow design and configuration. Links to execution reports identify the workflows exercised in controlled rehearsals.
 
-[Project walkthrough](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/README.md) · [Workflow export](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/workflow.json) · [Validation record](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/validation.json)
+## Lead management and sales operations
 
-## Real estate lead and follow-up workflows
+- **Unqualified or duplicate property enquiries.** Validates intake, checks Odoo for duplicates, drafts outreach, and routes it for sales approval. [AI Real Estate Lead Management](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/01-ai-real-estate-lead-management/README.md)
+- **Follow-ups and sales activity spread across tools.** Scores spreadsheet leads, routes outreach for approval, and writes activity records. [Lead Management, Outreach and Reporting](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/02-lead-management-and-reporting/README.md)
+- **Manual lead tracking in Google Sheets.** Checks for duplicates, updates lead rows, and records approval and follow-up status. [Google Sheets Lead CRM](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/06-google-sheets-lead-crm/README.md)
+- **Inconsistent handling of new property enquiries.** Uses structured AI outputs and a sales approval step. WhatsApp and Power BI destinations require configuration. [Real Estate Lead Agent](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/07-real-estate-lead-agent/README.md)
+- **Facebook leads reaching sales late or in duplicate.** Maps ad enquiries to Odoo opportunities, with duplicate checks, lead scoring, and notifications. [Facebook Leads to Odoo CRM](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/12-facebook-leads-to-odoo/README.md)
+- **Repeat data entry between website enquiries and EspoCRM.** Looks up and updates lead records, then routes drafted email and WhatsApp follow-up for approval. [EspoCRM Lead Management](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/20-espocrm-lead-management/README.md)
 
-### Property enquiry → EspoCRM → sales review
+## Customer communication and internal support
 
-The exported workflow validates enquiries, checks for duplicates in EspoCRM, and drafts a response for sales review before email or WhatsApp outreach. The public export documents the node configuration and review steps. [EspoCRM lead workflow](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/20-espocrm-lead-management/README.md)
+- **Customer replies getting lost in a shared inbox.** Classifies replies, looks up the lead, records activity, and routes the next action. [AI Email Reply Management](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/03-email-reply-management/README.md)
+- **Manual WhatsApp template campaigns.** Processes form or CSV entries and records template-send statuses. [WhatsApp Template Campaigns](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/04-whatsapp-template-campaigns/README.md)
+- **Repetitive WhatsApp enquiries.** Uses a Gemini agent with conversation memory and configured spreadsheet tools to draft and return replies. [WhatsApp Customer Service Agent](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/11-whatsapp-customer-service-agent/README.md)
+- **Staff switching tools to ask an AI assistant.** Receives Slack mentions, passes them to Gemini, and returns the reply in Slack. [Zenith Slack AI Bot](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/13-zenith-slack-ai-bot/README.md)
+- **Email replies left outside EspoCRM.** Logs replies against the lead and uses intent to route status updates, tasks, or meeting handling. [EspoCRM Email Reply Management](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/21-espocrm-email-reply-management/README.md)
+- **Manual outbound call tracking.** Checks contact status, requests a call through the voice-provider integration, and updates the lead row. [AI Outbound Call Agent](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/23-ai-outbound-call-agent/README.md)
 
-### Customer reply → CRM follow-up
+## Website production
 
-The email workflow looks up the lead, records the reply, and routes intent to a CRM update, follow-up task, or meeting review. [EspoCRM reply workflow](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/21-espocrm-email-reply-management/README.md)
+- **Repetitive WordPress and Elementor page setup.** Accepts page details and layout data, then calls WordPress and a configured layout-save endpoint. [WordPress Elementor Subworkflow](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/08-wordpress-elementor-subworkflow/README.md)
+- **Turning screenshot references into website changes.** Accepts screenshots in chat and delegates the proposed Elementor work to a configured workflow. [Elementor Chat Agent](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/09-elementor-chat-agent/README.md)
+
+## Content production and publishing
+
+- **Manual coordination of video generation and delivery.** Submits a video generation request, polls the job, saves the output to Drive, and sends a notification. [AI Video Generation and Delivery](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/05-ai-video-generation/README.md)
+- **Repeated drafting and review of social posts.** Selects a topic, drafts copy with Gemini, and routes it to Telegram review before the LinkedIn publishing steps. [AI Post Generator and Publisher](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/10-ai-post-generator-publisher/README.md)
+- **Coordinating copy, approval, and media for social publishing.** Uses sheet-based planning, Anthropic drafts, Telegram review, and a LinkedIn publishing path. Facebook and Instagram branches are drafts. [Social Media Post Automation](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/22-social-media-post-automation/README.md)
+
+## Website monitoring, SEO, and analytics
+
+- **Manual daily GA4 reporting.** Maps recent traffic metrics into dated website rows. [GA4 Daily Collector](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/14-ga4-daily-collector/README.md)
+- **Manual daily Search Console reporting.** Records daily Google Search performance by site. [GSC Daily Collector](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/15-gsc-daily-collector/README.md)
+- **Website outages going unnoticed.** Checks HTTP availability, classifies the result, and records a downtime alert. [Website Uptime Monitor](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/16-uptime-monitor/README.md)
+- **Mobile performance regressions across websites.** Records PageSpeed scores and timing metrics by site and date. [PageSpeed Performance Monitor](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/17-pagespeed-monitor/README.md)
+- **Manual tracking of keyword visibility.** Matches search results to the site domain and records the observed rank. [Keyword Ranking Collector](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/18-keyword-ranking/README.md)
+- **Running site health and reporting checks separately.** Coordinates collectors for active sites and routes aggregated status to Slack. [Master Traffic Orchestrator](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/19-master-traffic-orchestrator/README.md)
+- **Traffic reporting spread across multiple websites and accounts.** Combines analytics and Search Console summaries across sites and prepares consolidated reports. [Multi-site Traffic Monitoring](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ae59cb9baeadea057c7bd07f6c687e28059a2c4a/workflows/24-multi-site-traffic-monitoring/README.md)
 
 ## Reproducible n8n results
 
