@@ -1,4 +1,29 @@
-# Evidence and Verification
+# Analytics & Evidence
+
+[Portfolio overview](../README.md)
+
+## Evidence by category
+
+- [Digital Marketing Strategy](../digital-marketing/evidence/README.md)
+- [SEO & Search Visibility](../seo-portfolio/evidence/README.md)
+- [Web Development & UI/UX](../web-development/evidence/README.md)
+- [AI Automation](../ai-automation/evidence/README.md)
+- [CRM & Lead Operations](../crm-lead-operations/evidence/README.md)
+- [Content Creation](../content-creation/evidence/README.md)
+- [Social Media Marketing](../social-media-marketing/evidence/README.md)
+
+## Evidence index
+
+| Area | Evidence or material to add |
+| --- | --- |
+| Website verification | [Public route checks](#public-route-checks), [screenshots](#website-screenshots), and WordPress contribution records. |
+| Search Console and GA4 | [Search Console results](../seo-portfolio/README.md#google-search-console-results). Add approved GA4 evidence when available. |
+| Paid campaign reports | Add approved exports with the campaign scope and dates. |
+| CRM and automation | Add sanitized workflow test records, baselines, and observed outcomes. |
+
+## Measurement notes
+
+For each result, record the source, measurement period, baseline or denominator, and limitations. Confirm permission before publishing workplace evidence and remove personal data from exports and captures.
 
 ## Public route checks
 

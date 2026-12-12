@@ -1,10 +1,24 @@
-# Zenith Group Web Development Portfolio
+# Zenith Group Experiences
 
-**Dubai real estate websites · Multi-site delivery · Customer and partner journeys**
+**Dubai real estate · Websites, search visibility, and lead operations**
 
 I developed websites for Zenith Group across property development, investment, and broker collaboration. The case studies and ChatGPT Sites gallery show how I turn business requirements into public websites with clear navigation and enquiry paths.
 
-[Featured case studies](#featured-case-studies) · [ChatGPT Sites gallery](chatgpt-sites-portfolio/README.md) · [SEO Portfolio](seo-portfolio/README.md) · [Google Search visibility](google-search-visibility/README.md) · [Program scope](website-index/README.md) · [Evidence and verification](evidence/README.md)
+## Portfolio navigation
+
+Choose a category to open its experience summary and evidence. Each category has its own README and evidence folder. The [Analytics & Evidence index](evidence/README.md) links to source records across the portfolio.
+
+| Section | Scope | Evidence status | Browse evidence |
+| --- | --- | --- | --- |
+| [Overview & Featured Case Studies](overview/README.md) | My role, the website program, and selected projects. | Existing website case studies. | [Case studies](#featured-case-studies) |
+| [Digital Marketing Strategy](digital-marketing/README.md) | Audience research, campaign planning, lead funnels, paid media, and conversion optimization. | Campaign case studies pending. | [Digital Marketing Strategy evidence](digital-marketing/evidence/README.md) |
+| [SEO & Search Visibility](seo-portfolio/README.md) | Technical, on-page, content, local, and off-page SEO, structured data, and multi-site reporting. | Existing audits and Search Console evidence. | [SEO & Search Visibility evidence](seo-portfolio/evidence/README.md) |
+| [Web Development & UI/UX](web-development/README.md) | Website directory, case studies, landing pages, enquiry forms, and mobile experience. | Existing website case studies and screenshots. | [Web Development & UI/UX evidence](web-development/evidence/README.md) |
+| [AI Automation](ai-automation/README.md) | Workflow inventory, lead qualification, enquiry routing, follow-up, monitoring, and reporting. | Workflow evidence pending. | [AI Automation evidence](ai-automation/evidence/README.md) |
+| [CRM & Lead Operations](crm-lead-operations/README.md) | Lead capture, duplicate handling, assignment, pipeline stages, and handover. | CRM case studies pending. | [CRM & Lead Operations evidence](crm-lead-operations/evidence/README.md) |
+| [Content Creation](content-creation/README.md) | SEO articles, property copy, brochures, graphics, and property video. | Selected samples pending. | [Content Creation evidence](content-creation/evidence/README.md) |
+| [Social Media Marketing](social-media-marketing/README.md) | Channel strategy, content calendars, campaign examples, and performance reporting. | Campaign samples and reports pending. | [Social Media Marketing evidence](social-media-marketing/evidence/README.md) |
+| [Analytics & Evidence](evidence/README.md) | Website verification, search and conversion reports, and measurement notes. | Existing website and Search Console records. | [Evidence by category](evidence/README.md#evidence-by-category) |
 
 ## Program at a glance
 
